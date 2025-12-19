@@ -877,7 +877,6 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.oplusSensor-V1-ndk_platform \
     vendor.oplus.hardware.orms@1.0 \
     vendor.oplus.hardware.osense.client@1.0 \
-    vendor.oplus.hardware.performance-V1-ndk_platform \
     vendor.oplus.hardware.sendextcamcmd-V1-ndk_platform \
     vendor.oplus.hardware.sendextcamcmd-V1-service-impl \
     libQnnHtpAltPrepSkelodm_aiboost \
