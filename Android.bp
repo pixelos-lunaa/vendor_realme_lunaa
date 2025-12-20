@@ -10093,7 +10093,6 @@ cc_prebuilt_binary {
                 "android.hardware.biometrics.fingerprint@2.3",
                 "android.hardware.biometrics.fingerprint@2.2",
                 "android.hardware.biometrics.fingerprint@2.1",
-                "vendor.oplus.hardware.performance-V1-ndk_platform",
                 "vendor.oplus.hardware.osense.client-V1-ndk_platform",
                 "libosenseaidlhalclient",
                 "vendor.oplus.hardware.commondcs-V1-ndk_platform",
